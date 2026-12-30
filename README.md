@@ -1,9 +1,9 @@
-Student Performance Analysis and Prediction
+**Student Performance Analysis and Prediction****
 
-Project Overview
+**Project Overview**
 An end-to-end data science project analysing student academic performance and predicting mathematics scores using machine learning.
 
-Technologies Used
+** Technologies Used**
 - Python
 - Pandas and NumPy
 - Matplotlib and Seaborn
@@ -11,7 +11,7 @@ Technologies Used
 - Scikit-learn
 - Jupyter Notebook
 
-Project Workflow
+**Project Workflow**
 1. Data cleaning and preprocessing
 2. Exploratory Data Analysis (EDA)
 3. SQL-based data analysis
@@ -20,19 +20,16 @@ Project Workflow
 6. Model comparison using MAE, RMSE and R²
 7. Best model selection
 
-Machine Learning Models
+**Machine Learning Models**
 - Linear Regression
 - Random Forest Regressor
 - HistGradientBoosting Regressor
 
-Evaluation
+**Evaluation**
 Models are evaluated using:
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R² Score
 
-Project Status
+**Project Status**
 Completed initial analysis and model comparison.
-
-Author
-Data Science Portfolio Project

@@ -1,4 +1,4 @@
-**Student Performance Analysis and Prediction****
+**Student Performance Analysis and Prediction**
 
 **Project Overview**
 An end-to-end data science project analysing student academic performance and predicting mathematics scores using machine learning.
